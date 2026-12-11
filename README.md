@@ -13,7 +13,7 @@ Project 5: Dimensionality Reduction<br>
 Project 6: Artificial Neural Network<br>
 Project 7: Natural Language Processing<br>
 Link to the Project Notebooks:<br>
-Project 1: [PASTE P1 WORD DOC LINK HERE]<br>
+Project 1: https://drive.google.com/file/d/1-3ZSYkXCsvY_Hb7M8ACUGhItvnWirHos/view?usp=sharing<br>
 Project 2: https://colab.research.google.com/drive/1Pr6KmInFhJzkmNaMfWI2PY6b1Zfk4Ckz?usp=sharing<br>
 Project 3: https://colab.research.google.com/drive/1DHJlStBTcqUuL8TeHpnkvJwjLiafU6f8?usp=sharing<br>
 Project 4: https://colab.research.google.com/drive/1oTWWAVg6gwOn82hxx95tSDuldu3QBVac<br>
