@@ -22,4 +22,4 @@ Project 4: https://colab.research.google.com/drive/1oTWWAVg6gwOn82hxx95tSDuldu3Q
 Project 5: https://colab.research.google.com/drive/1kXXUox6rHCUzXkdD03sx7vKejmQ7sebI<br>
 Project 6: https://colab.research.google.com/drive/1IhrM0-XwsfS1YVYFzyt3n2EeY7F9kWpR<br>
 Project 7: https://colab.research.google.com/drive/1kUs9JbzPJkHE5ESOX9_48cGQFlYwnRK3<br>
-Link to the Google Drive folder (AI_For_Business): https://drive.google.com/drive/folders/1HcJhvOpcI40Hwo-M3cNK8NJmDYCKkFfp?usp=sharing<br>
+Link to the Google Drive folder (AI_For_Business): https://drive.google.com/drive/folders/1HcJhvOpcI4OHwo-M3cNK8NJmDYCKkFfp?usp=sharing<br>
